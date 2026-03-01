@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+/* HEADER */
+header{
+    background:#2c2c2c;
+    padding:20px;
+    text-align:center;
+    color:white;
+}
+
+/* NAVBAR */
+nav{
+    background:#333;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    padding:15px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+}
+
+nav a:hover{
+    color:#b103dd;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+/* HERO */
+.hero{
+    background-image:linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+    url('https://images.unsplash.com/photo-1506744038136-46273834b3fb');
+    background-size:cover;
+    background-position:center;
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    text-align:center;
+}
+
+.btn{
+    margin-top:20px;
+    padding:10px 25px;
+    background:white;
+    color:black;
+    text-decoration:none;
+    border-radius:5px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#ddd;
+}
+
+/* SERVICES */
+.services{
+    padding:70px 20px;
+    background:#f4f4f4;
+    text-align:center;
+}
+
+.services-wrapper{
+    max-width:1100px;
+    margin:auto;
+    display:flex;
+    gap:30px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.service-item{
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    flex:1 1 300px;
+    transition:0.3s;
+}
+
+.service-item:hover{
+    transform:translateY(-5px);
+}
+
+/* PORTFOLIO */
+.portofolio{
+    padding:70px 20px;
+    text-align:center;
+}
+
+.portofolio-grid{
+    max-width:1100px;
+    margin:40px auto 0;
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(300px,1fr));
+    gap:20px;
+}
+
+.portofolio-grid img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+/* ABOUT */
+#about{
+    padding:70px 20px;
+    background:#f4f4f4;
+}
+
+.about-wrapper{
+    max-width:1100px;
+    margin:auto;
+    display:flex;
+    gap:50px;
+    flex-wrap:wrap;
+    align-items:center;
+}
+
+.texx{
+    flex:1;
+}
+
+.stat{
+    display:flex;
+    gap:30px;
+    margin-top:20px;
+}
+
+.utkimg{
+    flex:1;
+}
+
+.utkimg img{
+    width:100%;
+    border-radius:10px;
+}
+
+/* CONTACT */
+.contact{
+    padding:70px 20px;
+    text-align:center;
+}
+
+</style>
+</head>
+<body>
+
+<header>
+<h1>Ibrastudio - Jasa Fotografi Profesional</h1>
+</header>
+
+<nav>
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<section class="hero">
+<h1>Selamat Datang di Ibrastudio</h1>
+<p>Kami menyediakan layanan fotografi profesional untuk berbagai kebutuhan Anda.</p>
+<a href="#services" class="btn">Lihat Layanan</a>
+</section>
+
+<section id="services" class="services">
+<h2>Layanan Kami</h2>
+<div class="services-wrapper">
+
+<div class="service-item">
+<h3>Fotografi Pernikahan</h3>
+<p>Kami menangkap momen indah pernikahan Anda dengan keahlian dan kreativitas.</p>
+</div>
+
+<div class="service-item">
+<h3>Fotografi Produk</h3>
+<p>Kami membantu mempromosikan produk Anda dengan foto berkualitas tinggi.</p>
+</div>
+
+<div class="service-item">
+<h3>Fotografi Acara</h3>
+<p>Kami mendokumentasikan acara Anda dengan gaya unik dan profesional.</p>
+</div>
+
+</div>
+</section>
+
+<section class="portofolio">
+<h2>Portofolio Kami</h2>
+<p>Beberapa karya terbaik kami</p>
+
+<div class="portofolio-grid">
+<img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb">
+<img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb">
+<img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb">
+</div>
+</section>
+
+<section id="about">
+<div class="about-wrapper">
+
+<div class="texx">
+<h2>Tentang Kami</h2>
+<p>Ibrastudio adalah jasa fotografi profesional yang berkomitmen mengabadikan momen berharga dengan kualitas terbaik.</p>
+
+<div class="stat">
+<div>
+<h3>20+</h3>
+<span>Tahun Pengalaman</span>
+</div>
+<div>
+<h3>500+</h3>
+<span>Sesi Foto</span>
+</div>
+<div>
+<h3>200+</h3>
+<span>Klien Puas</span>
+</div>
+</div>
+</div>
+
+<div class="utkimg">
+<img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb">
+</div>
+
+</div>
+</section>
+
+<section id="contact" class="contact">
+<h2>Hubungi Kami</h2>
+<p>Email: info@ibrastudio.com</p>
+<p>Telepon: +62 867 8439 8872</p>
+</section>
+
+</body>
+</html>
